@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="footer-title footer-description">
+  <title id="footer-title">Build with care; keep learning</title>
+  <desc id="footer-description">A minimal burgundy footer with a softly illuminated animated line.</desc>
+  <defs>
+    <linearGradient id="footer-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0" />
+      <stop offset="0.35" stop-color="#C77B9B" stop-opacity="0.65" />
+      <stop offset="0.72" stop-color="#E5B5C7" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0" />
+      <animate attributeName="x1" values="0;0.18;0" dur="12s" repeatCount="indefinite" />
+    </linearGradient>
+    <filter id="footer-glow" x="-10%" y="-300%" width="120%" height="700%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+  </defs>
+  <path d="M54 33 H1146" fill="none" stroke="url(#footer-rule)" stroke-width="5" stroke-opacity="0.6" filter="url(#footer-glow)" />
+  <path d="M54 33 H1146" fill="none" stroke="url(#footer-rule)" stroke-width="1" />
+  <path d="M54 33 H1146" fill="none" stroke="#F8F0F3" stroke-opacity="0.72" stroke-width="1" stroke-dasharray="54 1038" stroke-dashoffset="1092">
+    <animate attributeName="stroke-dashoffset" values="1092;0" dur="11s" repeatCount="indefinite" />
+  </path>
+  <circle cx="54" cy="33" r="2.5" fill="#C77B9B" />
+  <circle cx="1146" cy="33" r="2.5" fill="#C77B9B" />
+  <text x="600" y="79" text-anchor="middle" fill="#E5B5C7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="4">BUILD WITH CARE  ·  KEEP LEARNING</text>
+</svg>
